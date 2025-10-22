@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+body {
+    background-image: url(./assets/images/background-desktop.png);
+    color: white;
+     font-family: Inconsolata;
+}
+.container {
+    margin: auto;
+    text-align: center;
+}
+#box {
+    border: 1px solid  hsl(0, 0%, 100%);
+    display: flex;
+    flex-direction: column;
+}
+#avatar {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    border: 1px solid white;
+}
+#avatar_image {
+    border-radius: 8px;
+}
+.github {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    border: 1px solid green;
+}
+#name {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    border: 1px solid blue;
+}
+
+span {
+    background-color: linear-gradient(to right,  hsl(7, 86%, 67%),  hsl(0, 0%, 100%));
+}
